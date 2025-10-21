@@ -1,0 +1,63 @@
+{
+  "name": "compose2spec",
+  "version": "1.0.0",
+  "description": "Convert Docker Compose files to Docker Engine API ServiceSpec objects",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "scripts": {
+    "build": "tsc && rollup -c",
+    "dev": "tsc -w",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "docker",
+    "compose",
+    "swarm",
+    "api",
+    "convert",
+    "typescript"
+  ],
+  "author": "Maru-Yasa <marufilyasa13@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.17",
+    "@typescript-eslint/eslint-plugin": "^6.19.1",
+    "@typescript-eslint/parser": "^6.19.1",
+    "eslint": "^8.56.0",
+    "rollup": "^4.9.6",
+    "tslib": "^2.8.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Maru-Yasa/compose2spec.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Maru-Yasa/compose2spec/issues"
+  },
+  "homepage": "https://github.com/Maru-Yasa/compose2spec#readme"
+}
