@@ -8,5 +8,3 @@ export {
   parseComposeToServiceSpecsSync,
   composeServiceToSpec
 };
-
-export default parseComposeToServiceSpecs;
